@@ -1,0 +1,38 @@
+{
+ "name": "Sai Kiran (fictional)",
+ "current_title": "Data Analyst",
+ "years_experience": 2,
+ "location": "Hyderabad",
+ "skills": [
+  "SQL",
+  "Excel",
+  "Power BI",
+  "DAX",
+  "Python",
+  "pandas",
+  "Statistics",
+  "A/B testing"
+ ],
+ "education": "B.Tech Computer Science, 2022",
+ "summary": "Data analyst with 2 years at a retail company: built Power BI sales dashboards used by 30 managers, automated weekly reporting with Python and SQL, and ran A/B tests on checkout changes.",
+ "achievements": [
+  "Cut weekly reporting time from 6 hours to 30 minutes with Python automation",
+  "Built a Power BI sales dashboard used by 30 category managers",
+  "Ran 4 A/B tests; one checkout change lifted conversion by 3.2%"
+ ],
+ "preferences": {
+  "target_roles": [
+   "Data Analyst",
+   "Business Analyst",
+   "Product Analyst",
+   "BI Developer"
+  ],
+  "cities": [
+   "Hyderabad",
+   "Bengaluru"
+  ],
+  "open_to_remote": true,
+  "min_salary_lpa": 7.0,
+  "notice_period_days": 30
+ }
+}

@@ -1,0 +1,7 @@
+anthropic>=0.40
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+streamlit

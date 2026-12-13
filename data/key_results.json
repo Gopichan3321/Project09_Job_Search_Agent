@@ -1,0 +1,162 @@
+{
+ "mode": "demo (rule-based planner, no LLM)",
+ "task_success": 1.0,
+ "avg_steps": 3.0,
+ "scenarios": [
+  {
+   "task": "Find data analyst jobs in Hyderabad or Bengaluru for me",
+   "expected_tools": "match_resume, search_jobs",
+   "tools_used": "match_resume, search_jobs",
+   "right_tools": true,
+   "answer_ok": true,
+   "steps": 8,
+   "seconds": 0.002,
+   "success": true
+  },
+  {
+   "task": "Show remote data analyst jobs",
+   "expected_tools": "search_jobs",
+   "tools_used": "match_resume, search_jobs",
+   "right_tools": true,
+   "answer_ok": true,
+   "steps": 8,
+   "seconds": 0.001,
+   "success": true
+  },
+  {
+   "task": "Any GenAI engineer jobs posted this week?",
+   "expected_tools": "search_jobs",
+   "tools_used": "match_resume, search_jobs",
+   "right_tools": true,
+   "answer_ok": true,
+   "steps": 7,
+   "seconds": 0.001,
+   "success": true
+  },
+  {
+   "task": "Is J0103 a good fit for me?",
+   "expected_tools": "match_resume",
+   "tools_used": "match_resume",
+   "right_tools": true,
+   "answer_ok": true,
+   "steps": 1,
+   "seconds": 0.0,
+   "success": true
+  },
+  {
+   "task": "Tell me about job J0043",
+   "expected_tools": "get_job_details",
+   "tools_used": "get_job_details",
+   "right_tools": true,
+   "answer_ok": true,
+   "steps": 1,
+   "seconds": 0.0,
+   "success": true
+  },
+  {
+   "task": "What salary should I expect as a Data Analyst in Bengaluru?",
+   "expected_tools": "salary_insights",
+   "tools_used": "salary_insights",
+   "right_tools": true,
+   "answer_ok": true,
+   "steps": 1,
+   "seconds": 0.0,
+   "success": true
+  },
+  {
+   "task": "Which skills should I learn to become a Data Scientist?",
+   "expected_tools": "skill_gap_report",
+   "tools_used": "skill_gap_report",
+   "right_tools": true,
+   "answer_ok": true,
+   "steps": 1,
+   "seconds": 0.0,
+   "success": true
+  },
+  {
+   "task": "Write an enthusiastic cover letter for J0103",
+   "expected_tools": "draft_cover_letter",
+   "tools_used": "draft_cover_letter",
+   "right_tools": true,
+   "answer_ok": true,
+   "steps": 1,
+   "seconds": 0.001,
+   "success": true
+  },
+  {
+   "task": "Mark J0103 as Interview",
+   "expected_tools": "track_application",
+   "tools_used": "track_application",
+   "right_tools": true,
+   "answer_ok": true,
+   "steps": 1,
+   "seconds": 0.001,
+   "success": true
+  },
+  {
+   "task": "Show my application tracker",
+   "expected_tools": "list_applications",
+   "tools_used": "list_applications",
+   "right_tools": true,
+   "answer_ok": true,
+   "steps": 1,
+   "seconds": 0.0,
+   "success": true
+  }
+ ],
+ "n_jobs": 320,
+ "salary_median_by_role": {
+  "BI Developer": 9.5,
+  "Business Analyst": 11.4,
+  "Data Analyst": 9.1,
+  "Data Engineer": 12.4,
+  "Data Scientist": 13.0,
+  "GenAI Engineer": 18.3,
+  "ML Engineer": 13.8,
+  "Product Analyst": 13.3
+ },
+ "session": [
+  {
+   "user": "Find data analyst jobs in Hyderabad or Bengaluru for me",
+   "tools": [
+    "search_jobs",
+    "match_resume",
+    "match_resume",
+    "match_resume",
+    "match_resume",
+    "match_resume",
+    "match_resume",
+    "match_resume"
+   ],
+   "answer": "Found 15 matching postings; I scored the top 7 against your resume:\n1. **J0103** Data Analyst, Bluepeak Analytics (Hyderabad, Onsite) \u00b7 8.0-10.2 LPA \u00b7 match 100/100\n2. **J0305** Associate Data Analyst, Godavari Foods (Bengaluru, Onsite) \u00b7 5.7-7.2 LPA \u00b7 match 90/100\n3. **J0043** Data Analyst, Trident Payments (Pune, Remote) \u00b7 7.9-10.0 LPA \u00b7 match 80/100\n4. **J0078** Senior Data Analyst, Deccan Data"
+  },
+  {
+   "user": "Is the second one a good fit for me?",
+   "tools": [
+    "match_resume"
+   ],
+   "answer": "J0305 (Associate Data Analyst, Godavari Foods): match **90/100**, experience good. Missing must-haves: none."
+  },
+  {
+   "user": "Write a concise cover letter for the first one",
+   "tools": [
+    "draft_cover_letter"
+   ],
+   "answer": "Cover letter for J0103 saved to `outputs/cover_letter_J0103.md`:\n\nDear Hiring Team at Bluepeak Analytics,\n\nI'm applying for the Data Analyst role in Hyderabad. I'm a data analyst with 2 years of experience working with SQL, Excel, Power BI, Python.\n\nIn my current role I cut weekly reporting time from 6 hours to 30 minutes with Python automation, and I built a Power BI sales dashboard used by 30 ca"
+  },
+  {
+   "user": "Save the first one as Applied",
+   "tools": [
+    "track_application"
+   ],
+   "answer": "Done: J0103 is now **Applied** in your tracker."
+  },
+  {
+   "user": "Show my application tracker",
+   "tools": [
+    "list_applications"
+   ],
+   "answer": "You have 4 tracked applications:\n- J0103 \u00b7 Data Analyst at Bluepeak Analytics (Hyderabad): **Applied** (updated 2026-12-13)\n- J0009 \u00b7 Data Analyst at Saffron Insurance (Bengaluru): **Interview** (updated 2026-11-28)\n- J0006 \u00b7 Associate Data Analyst at Sahyadri Motors (Bengaluru): **Applied** (updated 2026-11-23)\n- J0013 \u00b7 Lead Data Analyst at Saffron Insurance (Bengaluru): **Rejected** (updated 20"
+  }
+ ]
+}
